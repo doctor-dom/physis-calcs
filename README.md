@@ -37,89 +37,91 @@ The main workflow (`/growth`) guides TW3-RUS bone age scoring through adult heig
 
 **C**omprehensive **A**ction-**L**everaging **C**alculator **S**uite
 
+On [`/calculators`](https://physiscalcs.dev/calculators), the **quik-nav** box jumps to a tool by acronym or keyword (website and offline APK). A unique keyword opens that calculator. A partial keyword that already matches fewer than three tools lists them. A shared keyword lists matches until you add a tie-breaker (for example `ISS diluted`).
+
 ### Adrenals/ Sex Steroids (`/calculators/adrenal`)
 
-| Tool | Route |
-| --- | --- |
-| BSA (Haycock or Costeff weight-only) & steroid potency wean/converter | `/bsa-steroid` |
-| 17OHP Intrepretation in Prematurity (Olgemöller 2003 and Pode-Shakked 2018) | `/cah-screening` |
-| CAH surveillance interpretation — hydrocortisone and fludrocortisone (Florinef) adjustments | `/cah-interpretation` |
-| XY DSD Steroid Panel — post-hCG T/DHT, T/Δ4A, ASI; Esoterix T/DHT/Δ4A conversion | `/xy-dsd-steroid-panel` |
+| Tool | Route | quik-nav |
+| --- | --- | --- |
+| BSA (Haycock or Costeff weight-only) & steroid potency wean/converter | `/bsa-steroid` | BSA, wean |
+| 17OHP Intrepretation in Prematurity (Olgemöller 2003 and Pode-Shakked 2018) | `/cah-screening` | 17OHP, prematurity |
+| CAH surveillance interpretation — hydrocortisone and fludrocortisone (Florinef) adjustments | `/cah-interpretation` | CAH, florinef, HCT |
+| XY DSD Steroid Panel — post-hCG T/DHT, T/Δ4A, ASI; Esoterix T/DHT/Δ4A conversion | `/xy-dsd-steroid-panel` | DSD, hCG |
 
 ### Bone Health (`/calculators/bone-health`)
 
-| Tool | Route |
-| --- | --- |
-| Renal electrolyte indices (TRP, CCR, spot UCa/UCr, TTKG) | `/renal-electrolytes` |
-| Calcium dosing (enteral / parenteral) | `/calcium-dosing` |
-| Figueras-Aloy MBDP risk-score | `/figueras-aloy-mbdp` |
-| DXA BMD Interpretation | `/dxa-bmd-interpretation` |
-| Bone turnover (P1NP and β-CTX) | `/bone-turnover-labs` |
+| Tool | Route | quik-nav |
+| --- | --- | --- |
+| Renal electrolyte indices (TRP, CCR, spot UCa/UCr, TTKG) | `/renal-electrolytes` | TRP, CaCr |
+| Calcium dosing (enteral / parenteral) | `/calcium-dosing` | Ca, CaCO3, calcium |
+| Figueras-Aloy MBDP risk-score | `/figueras-aloy-mbdp` | MBDP |
+| DXA BMD Interpretation | `/dxa-bmd-interpretation` | DXA, BMD |
+| Bone turnover (P1NP and β-CTX) | `/bone-turnover-labs` | CTX, turnover |
 
 Legacy routes `/trp` and `/ccr` redirect to `/renal-electrolytes`.
 
 ### Diabetes (`/calculators/diabetes`)
 
-| Tool | Route |
-| --- | --- |
-| A1c ↔ GMI ↔ fructosamine ↔ eAG (Cohen et al. preferred; Young et al. alternate) | `/a1c-converter` |
-| Insulin MDI → sliding scale (ISS) | `/insulin-mdi-iss` |
-| Diluted ISS generation | `/insulin-diluted-iss` |
-| MDI Calculator + TDD Estimator — raw bolus with ISF and ICR composites, or TDD / % basal / ISF / ICR | `/tdd-mdi` |
-| Insulin Resistant Indices — HOMA-IR, QUICKI, SPISE, Matsuda (optional OGTT) | `/insulin-resistant-indices` |
-| MODY Clinical Calculator — at diagnosis (age &lt; 20) or Exeter post-6-month PPV (≤35 y) | `/mody-clinical-calculator` |
-| Glycemia Risk Index (GRI) Calculator — AGP % → TIR, GRI, hypo/hyper components, zones A–E | `/glycemia-risk-index` |
-| New Onset T1DM TDD Wizard — point index, TDD, Lantus, ISF, ICR, rounding & pins | `/new-onset-t1dm-tdd` |
+| Tool | Route | quik-nav |
+| --- | --- | --- |
+| A1c ↔ GMI ↔ fructosamine ↔ eAG (Cohen et al. preferred; Young et al. alternate) | `/a1c-converter` | GMI, A1c, fructosamine |
+| Insulin MDI → sliding scale (ISS) | `/insulin-mdi-iss` | ISS, MDI |
+| Diluted ISS generation | `/insulin-diluted-iss` | ISS, diluted |
+| MDI Calculator + TDD Estimator — raw bolus with ISF and ICR composites, or TDD / % basal / ISF / ICR | `/tdd-mdi` | TDD, bolus |
+| Insulin Resistant Indices — HOMA-IR, QUICKI, SPISE, Matsuda (optional OGTT) | `/insulin-resistant-indices` | HOMA-IR, QUICKI |
+| MODY Clinical Calculator — at diagnosis (age &lt; 20) or Exeter post-6-month PPV (≤35 y) | `/mody-clinical-calculator` | MODY |
+| Glycemia Risk Index (GRI) Calculator — AGP % → TIR, GRI, hypo/hyper components, zones A–E | `/glycemia-risk-index` | GRI |
+| New Onset T1DM TDD Wizard — point index, TDD, Lantus, ISF, ICR, rounding & pins | `/new-onset-t1dm-tdd` | T1DM, new onset |
 
 ### Electrolytes/Fluids (`/calculators/electrolytes`)
 
-| Tool | Route |
-| --- | --- |
-| Sodium balance & replacement (FWD, hypo/hypernatremia infusion guidance) | `/sodium-balance` |
-| Hyperglycemia sodium correction | `/hyperglycemia-sodium-correction` |
-| Calcium correction for albumin | `/calcium-albumin` |
-| Maintenance IVF (Holliday–Segar) | `/maintenance-ivf` |
-| Glucose infusion rate — IV and enteral | `/gir` |
+| Tool | Route | quik-nav |
+| --- | --- | --- |
+| Sodium balance & replacement (FWD, hypo/hypernatremia infusion guidance) | `/sodium-balance` | FWD, Na |
+| Hyperglycemia sodium correction | `/hyperglycemia-sodium-correction` | BG, Na |
+| Calcium correction for albumin | `/calcium-albumin` | Ca, Alb, calcium |
+| Maintenance IVF (Holliday–Segar) | `/maintenance-ivf` | mIVF |
+| Glucose infusion rate — IV and enteral | `/gir` | GIR, HI |
 
 ### Gonad Auxology (`/calculators/gonad-auxology`)
 
-| Tool | Route |
-| --- | --- |
-| Stretched penile length (newborn) — Halil et al. and Feldman/Aaronson nomograms | `/spl-newborn` |
-| Stretched penile length (child) — Bulgarian, Schonfeld, and Feldman references | `/spl-child` |
-| Clitoral length/width (neonate) — Alaei et al. nomogram | `/clitoral-dimension` |
-| Uterine / ovarian SDS — Gilligan 2019 pelvic US mean±SD | `/uterine-ovary-sds` |
-| Physical Exam Staging Guide — Tanner/SMR, EGS, Prader, Quigley, Sinnecker, modified Ferriman–Gallwey | `/physical-exam-staging-guide` |
+| Tool | Route | quik-nav |
+| --- | --- | --- |
+| Stretched penile length (newborn) — Halil et al. and Feldman/Aaronson nomograms | `/spl-newborn` | SPL, newborn |
+| Stretched penile length (child) — Bulgarian, Schonfeld, and Feldman references | `/spl-child` | SPL, child |
+| Clitoral length/width (neonate) — Alaei et al. nomogram | `/clitoral-dimension` | clitoris |
+| Uterine / ovarian SDS — Gilligan 2019 pelvic US mean±SD | `/uterine-ovary-sds` | uterus, ovary |
+| Physical Exam Staging Guide — Tanner/SMR, EGS, Prader, Quigley, Sinnecker, modified Ferriman–Gallwey | `/physical-exam-staging-guide` | SMR, Prader |
 
 Legacy route `/calculators/normograms` redirects to `/calculators/gonad-auxology`.
 
 ### Outpatient Auxology (`/calculators/outpatient-auxology`)
 
-| Tool | Route |
-| --- | --- |
-| Pediatric hypertensive BP percentiles (AAP 2017) | `/pediatric-bp` |
-| Pediatric Extended BMI — CDC 95th %ile + Classes I–III and 4–5 | `/pediatric-extended-bmi` |
-| Growth Velocity SDS — infant WHO–Tanner (≤5.9 y) or pediatric HV both ancestries (>5.9 y) | `/gv-sds` |
-| Anthropometric ratio tools — SHOX/XO sit–stand and arm-span screening; sitting height SDS; ACH SH/LL SDS | `/anthropometric-ratio-tools` |
-| Diagnosis-Specific Growth — Shyr GAMLSS height SDS/%ile (2–20 y) plus PHP1A height/weight (Polish 2026, 3–18 y; optional CDC overlay) | `/diagnosis-specific-growth` |
-| Quick BW-for-GA tool — SGA/AGA/LGA (Chou 2026) plus ELBW, VLBW, LBW, graded macrosomia (Blencowe 2025) | `/quick-bw-for-ga` |
+| Tool | Route | quik-nav |
+| --- | --- | --- |
+| Pediatric hypertensive BP percentiles (AAP 2017) | `/pediatric-bp` | BP, HTN |
+| Pediatric Extended BMI — CDC 95th %ile + Classes I–III and 4–5 | `/pediatric-extended-bmi` | BMI |
+| Growth Velocity SDS — infant WHO–Tanner (≤5.9 y) or pediatric HV both ancestries (>5.9 y) | `/gv-sds` | GV |
+| Anthropometric ratio tools — SHOX/XO sit–stand and arm-span screening; sitting height SDS; ACH SH/LL SDS | `/anthropometric-ratio-tools` | SHOX, height, sit, wingspan |
+| Diagnosis-Specific Growth — Shyr GAMLSS height SDS/%ile (2–20 y) plus PHP1A height/weight (Polish 2026, 3–18 y; optional CDC overlay) | `/diagnosis-specific-growth` | growth chart |
+| Quick BW-for-GA tool — SGA/AGA/LGA (Chou 2026) plus ELBW, VLBW, LBW, graded macrosomia (Blencowe 2025) | `/quick-bw-for-ga` | SGA, AGA, LGA |
 
 ### Outpatient Endocrinology (`/calculators/outpatient-endocrinology`)
 
-| Tool | Route |
-| --- | --- |
-| Long-Acting GH IGF Correction — Table 2 SDS timing factors (Ngenla / Skytrofa / Sogroya) | `/lagh-igf-correction` |
-| IGF-1 / IGFBP-3 Z-score — multi-assay SDS + optional Tanner/SMR | `/igf1-zscore-roche` |
-| GH dosing — Initiate & Titrate (daily/weekly; doses/week schedule; obese Costeff/Mosteller BSA; indication start ranges; calculated vs pen dose; selectable pen strengths with exact/rounded 28-day supply) | `/gh-dosing` |
-| Levothyroxine dosing — age-based mcg/kg; optional BSA (100 mcg/m²) after 1 y | `/levothyroxine-dosing` |
-| NHLBI/PES/ADA Lipid Guideline — NHLBI/AHA bands, risk stratification, CHILD-1/CHILD-2, statin pathways | `/lipid-guideline` |
+| Tool | Route | quik-nav |
+| --- | --- | --- |
+| Long-Acting GH IGF Correction — Table 2 SDS timing factors (Ngenla / Skytrofa / Sogroya) | `/lagh-igf-correction` | LAGH, GH |
+| IGF-1 / IGFBP-3 Z-score — multi-assay SDS + optional Tanner/SMR | `/igf1-zscore-roche` | IGF-1, IGFBP-3 |
+| GH dosing — Initiate & Titrate (daily/weekly; doses/week schedule; obese Costeff/Mosteller BSA; indication start ranges; calculated vs pen dose; selectable pen strengths with exact/rounded 28-day supply) | `/gh-dosing` | GH, GH dose |
+| Levothyroxine dosing — age-based mcg/kg; optional BSA (100 mcg/m²) after 1 y | `/levothyroxine-dosing` | LT4 |
+| NHLBI/PES/ADA Lipid Guideline — NHLBI/AHA bands, risk stratification, CHILD-1/CHILD-2, statin pathways | `/lipid-guideline` | lipid, LDL |
 
 ### Lab References (`/calculators/lab-assays`)
 
-| Tool | Route |
-| --- | --- |
-| EMR Lab import + Plotting — paste Epic or Cerner exports; age/sex/SMR/draw-time Esoterix USA ranges with flags | `/lab-interpretation` |
-| Esoterix Reference Range + Unit Conversion | `/esoterix-labs` |
+| Tool | Route | quik-nav |
+| --- | --- | --- |
+| EMR Lab import + Plotting — paste Epic or Cerner exports; age/sex/SMR/draw-time Esoterix USA ranges with flags | `/lab-interpretation` | Epic, Cerner |
+| Esoterix Reference Range + Unit Conversion | `/esoterix-labs` | Esoterix, Reference |
 
 ### PEARLS (`/calculators/pearls`) — planned; hub hidden in CALCS UI
 
